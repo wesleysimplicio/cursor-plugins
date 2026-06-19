@@ -72,6 +72,11 @@
       "name": "pstack",
       "source": "pstack",
       "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence."
+    },
+    {
+      "name": "simplicio-tasks",
+      "source": "simplicio-tasks",
+      "description": "Universal looping AI orchestrator: autonomously clear a queue of work — issues, cards, CI failures, an epic — on any LLM/runtime, with dedup, auto-scaling, dual-path routing, and evidence-backed PRs."
     }
   ]
 }

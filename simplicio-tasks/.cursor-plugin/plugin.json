@@ -1,0 +1,31 @@
+{
+  "name": "simplicio-tasks",
+  "displayName": "Simplicio Tasks",
+  "version": "1.0.0",
+  "description": "Universal looping AI orchestrator: autonomously clear a queue of work — issues, cards, CI failures, an epic — on any LLM/runtime. Discovers work-items from any source, dedups, auto-scales to machine capacity, routes trivial items down a fast path and large queues through continuous heavy-path waves, then merges and closes with evidence.",
+  "author": {
+    "name": "Wesley Simplicio",
+    "email": "wesleybob4@gmail.com"
+  },
+  "homepage": "https://github.com/wesleysimplicio/simplicio-tasks",
+  "repository": "https://github.com/wesleysimplicio/simplicio-tasks",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "orchestrator",
+    "autonomous",
+    "agent-loop",
+    "issues",
+    "ci",
+    "runtime-agnostic",
+    "task-queue"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "automation",
+    "orchestration",
+    "agents",
+    "loop"
+  ],
+  "skills": "./skills/"
+}
